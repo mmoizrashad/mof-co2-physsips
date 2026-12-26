@@ -1,0 +1,70 @@
+{
+ "created": "2026-12-26 15:23:24",
+ "source_data": "1-s2.0-S0019452225003395-mmc1.docx",
+ "source_sha256": "ce6f6a2bd7d837bb2f24233220481e2d0954ca54f557af98c020d8e1cca4d7ea",
+ "analysed_rows": 1143,
+ "MOFs": 15,
+ "families": 8,
+ "seeds": [
+  42,
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "random_cv_repeats": 3,
+ "trials": {
+  "fast_models": 25,
+  "slow_models": 10,
+  "phys": 8
+ },
+ "phys_restarts": 4,
+ "bootstrap": 2000,
+ "permutations": 20000,
+ "retune_seeds": [
+  1,
+  2
+ ],
+ "environment": {
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "lightgbm": "4.6.0",
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10",
+  "shap": "0.54.1",
+  "optuna": "5.1.0",
+  "scikit-learn": "1.6.1",
+  "python": "3.13.18"
+ },
+ "files": {
+  "data_clean.csv": {
+   "bytes": 157800,
+   "sha256": "cf1f23e610a4953e09b3a698601d4218ce157f28657b6b87e10e728fb8fc13d1"
+  },
+  "exclusion_ledger.csv": {
+   "bytes": 614,
+   "sha256": "79196baba704aaf8a68a3600d7d404ebbb481eb6517f90a4b6ceade76e0e959f"
+  },
+  "external_isotherms_NIST.csv": {
+   "bytes": 4562,
+   "sha256": "e0dae07d612eed42ce6083045b0357aed5a67010fe7ceb8e9e439425ef65547b"
+  },
+  "external_predictions.csv": {
+   "bytes": 136431,
+   "sha256": "f88683f38597442101bf96514bd2cd9e305dff850e24e66ac699ffb76315777f"
+  },
+  "fold_manifest.csv.gz": {
+   "bytes": 22386,
+   "sha256": "17e5d8868a7667a3371521d2dc21ada1c7168064cf973d18bb7ba19c5f54602e"
+  },
+  "oof_predictions.csv.gz": {
+   "bytes": 8933530,
+   "sha256": "b2954f2f0c122c0d59a1d6d2055f605ceb75eef34c8b925f3838e7014a56011a"
+  },
+  "tuned_parameters.json": {
+   "bytes": 43641,
+   "sha256": "0e7136bdd946ff86df427f8291f98565b0b2a4b5512fe449af30ed97be7a0cbe"
+  }
+ }
+}

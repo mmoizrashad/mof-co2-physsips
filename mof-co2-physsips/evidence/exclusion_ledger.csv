@@ -1,0 +1,12 @@
+source_row,MOF,SA,PV,T,P,Q,Additions,reason
+757,MOF-2,345,0.136,298,0.0,0.0,None,P <= 0
+785,MOF-2,345,0.136,298,42.2,3.2,None,exact duplicate (
+796,MOF-2,345,0.136,298,0.0,0.1,None,P <= 0
+797,MOF-505,1547,0.603,298,0.0,0.0,None,P <= 0
+825,MOF-505,1547,0.603,298,42.5,10.4,None,exact duplicate (
+829,MOF-74,816,0.327,298,0.0,0.0,None,P <= 0
+857,MOF-74,816,0.327,298,42.4,10.4,None,exact duplicate (
+861,Cu3(BTC)2,1781,0.701,298,0.0,0.0,None,P <= 0
+888,Cu3(BTC)2,1781,0.701,298,42.4,10.6,None,exact duplicate (
+892,MOF-177,4508,1.75,298,0.0,0.0,None,P <= 0
+924,MOF-177,4508,1.75,298,42.5,33.9,None,exact duplicate (
