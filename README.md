@@ -16,7 +16,11 @@ notebooks/
   03_MOF_CO2_v5_robustness_external.ipynb   balanced loss, LOSO/LOCO, PV sensitivity, re-tuning, Q_st, IRMOF test -> results_v5/cache
   04_MOF_CO2_v6_figures_evidence.ipynb      final figures, Tables S4-S5, matched-pressure test, evidence package -> results_v6
 scripts/
-  fig3_redraw.py                            redraw of Fig. 3 from the tabulated results (legend outside the axes)
+  recompute_stats.py                        recomputes every paired contrast, Friedman/Nemenyi test, influence analysis,
+                                            applicability-domain statistic, interpolation count and IRMOF per-MOF error
+                                            from the evidence package (no refitting); prints all results
+  make_revision_figures.py                  redraws Figs. 4, 5, 6, 8, 11, S3 and S5 from the evidence package
+  fig3_redraw.py                            redraw of Fig. 3 from the tabulated results
 data/                                       put the input files here (see below); not redistributed
 evidence/                                   evidence_package.zip produced by notebook 04
 ```
@@ -44,6 +48,19 @@ Google Colab (CPU is enough):
 3. Results are printed in the notebook output; figures are written to `results_v*/figures/`.
 
 Set `MOF_FAST=1` for a quick smoke test with reduced trials and bootstraps. Keep it unset to reproduce the paper.
+
+## Checking the reported statistics without retraining
+
+```
+pip install numpy pandas scipy matplotlib
+python scripts/recompute_stats.py evidence/                 # prints every table of the statistics
+python scripts/recompute_stats.py evidence/ --save stats/   # also writes them as CSV
+python scripts/make_revision_figures.py evidence/ stats/ figs/
+```
+
+The script reads only `data_clean.csv`, `oof_predictions.csv.gz`, `fold_manifest.csv.gz` and `external_predictions.csv`
+from `evidence/` (unzip `evidence_package.zip` there first). `evidence/residual_bands_table.csv` is the coverage table of the
+residual bands as printed by notebook 04.
 
 ## Software
 
